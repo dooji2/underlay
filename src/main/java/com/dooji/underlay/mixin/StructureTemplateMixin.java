@@ -113,7 +113,7 @@ public abstract class StructureTemplateMixin {
 
     @Inject(method = "placeInWorld", at = @At("RETURN"))
     private void placeOverlays(ServerLevelAccessor world, BlockPos pos, BlockPos pivot, StructurePlaceSettings settings, RandomSource random, int flags, CallbackInfoReturnable<Boolean> cir) {
-        if (!cir.getReturnValueZ() || relativeOverlays.isEmpty()) {
+        if (world.isClientSide() || !cir.getReturnValueZ() || relativeOverlays.isEmpty()) {
             return;
         }
 
