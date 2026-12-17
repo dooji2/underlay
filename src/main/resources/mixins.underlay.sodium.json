@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "package": "com.dooji.underlay.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SodiumLevelSliceMixin",
+    "SodiumRenderSectionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}
