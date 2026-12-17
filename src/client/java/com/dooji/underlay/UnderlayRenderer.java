@@ -34,6 +34,10 @@ public class UnderlayRenderer {
         WorldRenderEvents.BEFORE_ENTITIES.register(UnderlayRenderer::renderOverlayBlockEntities);
     }
 
+    public static boolean hasSectionOverlays(long section) {
+        return SECTION_CACHE.containsKey(section);
+    }
+
     public static void registerOverlay(BlockPos pos, BlockState state) {
         BlockPos immutablePos = pos.toImmutable();
         long section = ChunkSectionPos.toLong(immutablePos);
