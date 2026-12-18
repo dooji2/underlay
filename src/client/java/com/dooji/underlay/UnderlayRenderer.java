@@ -35,6 +35,10 @@ public class UnderlayRenderer {
         NeoForge.EVENT_BUS.addListener(UnderlayRenderer::renderOverlayBlockEntities);
     }
 
+    public static boolean hasSectionOverlays(long section) {
+        return SECTION_CACHE.containsKey(section);
+    }
+
     public static void registerOverlay(BlockPos pos, BlockState state) {
         BlockPos immutablePos = pos.immutable();
         long section = SectionPos.asLong(immutablePos);
