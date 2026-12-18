@@ -5,7 +5,8 @@
 	"client": [
 		"ClientPlayerInteractionManagerAccessor",
 		"MinecraftClientMixin",
-		"SectionCompilerMixin"
+		"SectionCompilerMixin",
+		"SectionOcclusionGraphMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

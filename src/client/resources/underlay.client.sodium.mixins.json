@@ -3,7 +3,9 @@
 	"package": "com.dooji.underlay.mixin.client",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"SodiumChunkBuilderMeshingTaskMixin"
+		"SodiumChunkBuilderMeshingTaskMixin",
+		"SodiumLevelSliceMixin",
+		"SodiumRenderSectionManagerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
